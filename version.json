@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.3.0-fase3",
-  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_9.apk",
-  "notes": "Fase 3: cada ambiente pode ter a sua proxy (SOCKS5 ou HTTP, com teste de IP, cidade e fuso). Se a proxy cair, o app fica sem internet e nunca usa o seu IP real. Agora dá para escolher qualquer app instalado no celular para rodar no ambiente."
+  "versionCode": 10,
+  "versionName": "0.4.0-isolamento",
+  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_10.apk",
+  "notes": "Isolamento: cada ambiente agora tem ID do Widevine, ID de publicidade e nome do aparelho próprios. Nenhum ambiente consegue ler localização, contatos, SMS, chamadas, chip, Wi-Fi ou Bluetooth do celular real. O Diagnóstico confere tudo isso. Abra cada ambiente uma vez depois de atualizar."
 }
