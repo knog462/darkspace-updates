@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.1.6-fase1",
-  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_7.apk",
-  "notes": "Corrige o Instagram fechando na tela de login."
+  "versionCode": 8,
+  "versionName": "0.2.0-fase2",
+  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_8.apk",
+  "notes": "Fase 2: cada ambiente agora finge ser um celular diferente (marca, modelo e Android ID próprios). Ambientes antigos ganham um aparelho automaticamente."
 }
