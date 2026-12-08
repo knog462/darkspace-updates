@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.1.3-fase1",
-  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_4.apk",
-  "notes": "Atualização dentro do app: o DarkSpace agora avisa quando tem versão nova. Inclui a correção do Instagram fechando ao abrir."
+  "versionCode": 5,
+  "versionName": "0.1.4-fase1",
+  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_5.apk",
+  "notes": "O registro de erros agora inclui o motivo exato de o Instagram fechar. Abra o Instagram, espere fechar e envie o registro de novo."
 }
