@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.2.0-fase2",
-  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_8.apk",
-  "notes": "Fase 2: cada ambiente agora finge ser um celular diferente (marca, modelo e Android ID próprios). Ambientes antigos ganham um aparelho automaticamente."
+  "versionCode": 9,
+  "versionName": "0.3.0-fase3",
+  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_9.apk",
+  "notes": "Fase 3: cada ambiente pode ter a sua proxy (SOCKS5 ou HTTP, com teste de IP, cidade e fuso). Se a proxy cair, o app fica sem internet e nunca usa o seu IP real. Agora dá para escolher qualquer app instalado no celular para rodar no ambiente."
 }
