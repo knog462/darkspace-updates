@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "0.6.1-galeria",
-  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_13.apk",
-  "notes": "Galeria isolada: o ambiente não vê mais as fotos, vídeos e áudios do celular (aparece vazio). Atualize e rode o Diagnóstico de novo para conferir."
+  "versionCode": 14,
+  "versionName": "0.6.2-pasta",
+  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_14.apk",
+  "notes": "EXPERIMENTAL: esconde o sinal da pasta de dados do container. Teste com cuidado: os apps precisam continuar ABRINDO normalmente dentro dos ambientes. Se algum app não abrir, me avise que eu desfaço. Rode o Diagnóstico para ver se o sinal da pasta de dados sumiu."
 }
