@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.6.0-clipboard",
-  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_12.apk",
-  "notes": "Área de transferência separada: cada ambiente tem a sua, só na memória. O que você copia dentro de um ambiente não vaza para outro nem para o celular, e o que copia fora não entra no ambiente. Depois de atualizar, abra o app de cada ambiente uma vez."
+  "versionCode": 13,
+  "versionName": "0.6.1-galeria",
+  "apkUrl": "https://raw.githubusercontent.com/knog462/darkspace-updates/main/apk/DarkSpace_13.apk",
+  "notes": "Galeria isolada: o ambiente não vê mais as fotos, vídeos e áudios do celular (aparece vazio). Atualize e rode o Diagnóstico de novo para conferir."
 }
